@@ -3,7 +3,7 @@
 I have zero programming experience. I only have basic system administration / helpdesk / tool support skills. This code was created by DeepSeek with my prompts. I merely tested it and suggested improvements. 
 
 # yandexmusicplaylists
-Script for User JS/CSS Chrome extention, allowing the user to automatically add an album to a yandex.music playlist preserving the track order. It doesn't use any APIs, just emulates your click. Tested with the 1440p screen resolution.
+Script for User JS/CSS Chrome extention, allowing the user to automatically add an album to a yandex.music playlist preserving the track order. It doesn't use any APIs, just emulates your clicks. Tested with the 1440p screen resolution.
 
 # Requirements
 
