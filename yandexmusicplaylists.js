@@ -1,10 +1,7 @@
 // ==UserScript==
-// @name         Яндекс Музыка — Универсальный автокликер в плейлист
-// @namespace    http://tampermonkey.net/
-// @version      2.3.0
-// @description  Добавляет треки в любой плейлист (с выбором на странице)
+// @name         yandex music playlist auto clicker
+// @version      1.0.0
 // @match        https://music.yandex.ru/*
-// @grant        none
 // ==/UserScript==
 
 (function () {
