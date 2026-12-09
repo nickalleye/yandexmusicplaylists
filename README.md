@@ -19,4 +19,4 @@ Compatible with userscript managers such as Tampermonkey and User JavaScript and
 3) in the URL pattern field on the upper part of the screen, add "https://music.yandex.ru/*"
 4) create a playlist on yandex.music and give it a short simple name like P01
 5) open an album on the yandex.music website and type the name of the playlist in the appearing window (upper right corner)
-6) click "Добавить" and wait for it to finish
+6) click "Добавить" and wait for it to finish.
